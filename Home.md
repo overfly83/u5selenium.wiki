@@ -2,7 +2,7 @@ Welcome to the u5selenium wiki!
 ***
 
 
-# The main purpose of the framework is to categorize the frontend ui elements into several main controls, take them as the base unit as the selenium framework.
+### The main purpose of the framework is to categorize the frontend ui elements into several main controls, take them as the base unit as the selenium framework.
 
 As the begining of the framework setup, we need to evaluate the technical framework for the frontend dev side. As a sophisticated framework, there should be libs include all controls for commonly using in the project instead of developing different customized controls.
 
@@ -10,7 +10,7 @@ On top of that, we start to build some basic business logic which is suppose to 
 
 At last, the framework should be ready and out of box for end tester in the functional area.
 
-Feature:
+### Feature:
 ***
 
 * multi browser support
